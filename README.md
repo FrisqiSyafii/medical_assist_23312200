@@ -1,6 +1,10 @@
 # medical_assist_23312200
+Nama : Frisqi As'adur Rofiq Syafi'I
+NPM : 23312200
 
-A new Flutter project.
+Merupakan Tugas Mata Kuliah Pemrograman Mobile II Kelas IF 23 D
+
+Dosen Pengampu : Reflan Nuari, S.Kom., M.Kom.
 
 ## Getting Started
 
